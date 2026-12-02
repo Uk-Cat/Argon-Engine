@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>WebRender GL baseline</title>
+<style>
+  html, body { margin: 0; padding: 0; width: 1024px; height: 768px; background: #0000ff; }
+  #left { position: absolute; left: 0; top: 0; width: 512px; height: 768px; background: #ff0000; }
+  #box { position: absolute; left: 256px; top: 192px; width: 512px; height: 384px; background: #00ff00; }
+  #grad { position: absolute; left: 0; top: 0; width: 1024px; height: 256px; background: linear-gradient(to right, #000000, #ffffff); }
+  #text { position: absolute; left: 32px; top: 600px; color: #ffffff; font: 48px sans-serif; }
+</style>
+</head>
+<body>
+<div id="left"></div>
+<div id="box"></div>
+<div id="grad"></div>
+<div id="text">Servo WebRender GL baseline</div>
+</body>
+</html>

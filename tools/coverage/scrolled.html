@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>scrolled</title>
+<style>
+  html, body { margin: 0; padding: 0; width: 100%; }
+  .band { width: 100%; height: 64px; }
+</style>
+</head>
+<body>
+<div class="band" style="background:#ff0000"></div>
+<div class="band" style="background:#00ff00"></div>
+<div class="band" style="background:#0000ff"></div>
+<div class="band" style="background:#ffff00"></div>
+<div class="band" style="background:#00ffff"></div>
+<div class="band" style="background:#ff00ff"></div>
+<div class="band" style="background:#000000"></div>
+<div class="band" style="background:#ffffff"></div>
+<div class="band" style="background:#ff0000"></div>
+<div class="band" style="background:#00ff00"></div>
+<div class="band" style="background:#0000ff"></div>
+<div class="band" style="background:#ffff00"></div>
+<div class="band" style="background:#00ffff"></div>
+<div class="band" style="background:#ff00ff"></div>
+<div class="band" style="background:#000000"></div>
+<div class="band" style="background:#ffffff"></div>
+<div class="band" style="background:#ff0000"></div>
+<div class="band" style="background:#00ff00"></div>
+<div class="band" style="background:#0000ff"></div>
+<div class="band" style="background:#ffff00"></div>
+<div class="band" style="background:#00ffff"></div>
+<div class="band" style="background:#ff00ff"></div>
+<div class="band" style="background:#000000"></div>
+<div class="band" style="background:#ffffff"></div>
+<div class="band" style="background:#ff0000"></div>
+<div class="band" style="background:#00ff00"></div>
+<div class="band" style="background:#0000ff"></div>
+<div class="band" style="background:#ffff00"></div>
+<div class="band" style="background:#00ffff"></div>
+<div class="band" style="background:#ff00ff"></div>
+<div class="band" style="background:#000000"></div>
+<div class="band" style="background:#ffffff"></div>
+<script>
+  // Scroll the page to a fixed offset, so the captured frame is a view of the
+  // page that is not its first screen. The offset is a whole number of bands
+  // (13 * 64), so the top of the frame is the magenta band.
+  window.scrollTo(0, 832);
+</script>
+</body>
+</html>

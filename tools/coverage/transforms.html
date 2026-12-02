@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>transforms</title>
+<style>
+  html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #ffffff; }
+  .box { position: absolute; width: 200px; height: 120px; }
+  #rot { left: 60px; top: 80px; background: #d02020; transform: rotate(20deg); }
+  #scale { left: 300px; top: 60px; background: #20a020; transform: scale(1.4, 0.7); }
+  #skew { left: 120px; top: 320px; background: #2040d0; transform: skewX(-25deg); }
+  #nested {
+    left: 480px; top: 260px; background: #c0c000;
+    transform: rotate(-30deg) scale(0.9);
+  }
+  #nested > div {
+    position: absolute; left: 20px; top: 20px; width: 100px; height: 60px;
+    background: #8000c0; transform: rotate(45deg);
+  }
+  #translated { left: 600px; top: 60px; background: #000000; transform: translate(40px, 30px); }
+</style>
+</head>
+<body>
+<div id="rot" class="box"></div><div id="scale" class="box"></div><div id="skew" class="box"></div>
+<div id="nested" class="box"><div></div></div><div id="translated" class="box"></div>
+</body>
+</html>

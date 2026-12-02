@@ -1,0 +1,439 @@
+   Compiling webrender v0.70.1 (C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender)
+warning: use of deprecated constant `std::f64::NAN`: replaced by the `NAN` associated constant on `f64`
+    --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\profiler.rs:1559:30
+     |
+1559 |             value: std::f64::NAN,
+     |                              ^^^
+     |
+     = note: `#[warn(deprecated)]` on by default
+
+warning: use of deprecated constant `std::f64::NAN`: replaced by the `NAN` associated constant on `f64`
+    --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\profiler.rs:1649:32
+     |
+1649 |         self.value = std::f64::NAN;
+     |                                ^^^
+
+warning: use of deprecated constant `std::f64::MIN`: replaced by the `MIN` associated constant on `f64`
+    --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\profiler.rs:1662:39
+     |
+1662 |             self.next_max = std::f64::MIN;
+     |                                       ^^^
+
+warning: use of deprecated module `std::i32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\batch.rs:37:16
+   |
+37 | use std::{f32, i32, usize};
+   |                ^^^
+
+warning: use of deprecated module `std::usize`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\batch.rs:37:21
+   |
+37 | use std::{f32, i32, usize};
+   |                     ^^^^^
+
+warning: use of deprecated constant `std::usize::MAX`: replaced by the `MAX` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\batch.rs:326:41
+    |
+326 |             current_batch_index: usize::MAX,
+    |                                         ^^^
+
+warning: use of deprecated constant `std::usize::MAX`: replaced by the `MAX` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\batch.rs:335:43
+    |
+335 |         self.current_batch_index = usize::MAX;
+    |                                           ^^^
+
+warning: use of deprecated constant `std::usize::MAX`: replaced by the `MAX` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\batch.rs:351:47
+    |
+351 |            self.current_batch_index == usize::MAX ||
+    |                                               ^^^
+
+warning: use of deprecated constant `std::usize::MAX`: replaced by the `MAX` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\batch.rs:423:41
+    |
+423 |             current_batch_index: usize::MAX,
+    |                                         ^^^
+
+warning: use of deprecated constant `std::usize::MAX`: replaced by the `MAX` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\batch.rs:432:43
+    |
+432 |         self.current_batch_index = usize::MAX;
+    |                                           ^^^
+
+warning: use of deprecated constant `std::usize::MAX`: replaced by the `MAX` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\batch.rs:454:68
+    |
+454 |         if is_large_occluder || self.current_batch_index == usize::MAX ||
+    |                                                                    ^^^
+
+warning: use of deprecated module `std::u32`: all constants in this module replaced by associated constants on the type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\clip.rs:114:22
+    |
+114 | use std::{iter, ops, u32, mem};
+    |                      ^^^
+
+warning: use of deprecated module `std::u32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\spatial_tree.rs:15:16
+   |
+15 | use std::{ops, u32};
+   |                ^^^
+
+warning: use of deprecated constant `std::u32::MAX`: replaced by the `MAX` associated constant on this type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\spatial_tree.rs:66:65
+   |
+66 |     pub const INVALID: SpatialNodeIndex = SpatialNodeIndex(u32::MAX);
+   |                                                                 ^^^
+
+warning: use of deprecated constant `std::u32::MAX`: replaced by the `MAX` associated constant on this type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\spatial_tree.rs:73:65
+   |
+73 |     pub const UNKNOWN: SpatialNodeIndex = SpatialNodeIndex(u32::MAX - 1);
+   |                                                                 ^^^
+
+warning: use of deprecated constant `std::u32::MAX`: replaced by the `MAX` associated constant on this type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\spatial_tree.rs:98:43
+   |
+98 |         debug_assert!(index < ::std::u32::MAX as usize);
+   |                                           ^^^
+
+warning: use of deprecated module `std::u64`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\composite.rs:24:16
+   |
+24 | use std::{ops, u64, os::raw::c_void, hash};
+   |                ^^^
+
+warning: use of deprecated constant `std::u64::MAX`: replaced by the `MAX` associated constant on this type
+    --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\composite.rs:1344:69
+     |
+1344 |     pub const DEBUG_OVERLAY: NativeSurfaceId = NativeSurfaceId(u64::MAX);
+     |                                                                     ^^^
+
+warning: use of deprecated module `std::u32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\freelist.rs:23:16
+   |
+23 | use std::{fmt, u32};
+   |                ^^^
+
+warning: use of deprecated module `std::i32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\gpu_types.rs:18:10
+   |
+18 | use std::i32;
+   |          ^^^
+
+warning: use of deprecated constant `std::i32::MAX`: replaced by the `MAX` associated constant on this type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\gpu_types.rs:37:24
+   |
+37 |         ZBufferId(i32::MAX)
+   |                        ^^^
+
+warning: use of deprecated module `std::usize`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\internal_types.rs:23:11
+   |
+23 | use std::{usize, i32};
+   |           ^^^^^
+
+warning: use of deprecated module `std::i32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\internal_types.rs:23:18
+   |
+23 | use std::{usize, i32};
+   |                  ^^^
+
+warning: use of deprecated module `std::u8`: all constants in this module replaced by associated constants on the type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\picture.rs:130:16
+    |
+130 | use std::{mem, u8, u32};
+    |                ^^
+
+warning: use of deprecated module `std::u32`: all constants in this module replaced by associated constants on the type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\picture.rs:130:20
+    |
+130 | use std::{mem, u8, u32};
+    |                    ^^^
+
+warning: use of deprecated module `std::u32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\prim_store\mod.rs:24:17
+   |
+24 | use std::{hash, u32, usize};
+   |                 ^^^
+
+warning: use of deprecated module `std::usize`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\prim_store\mod.rs:24:22
+   |
+24 | use std::{hash, u32, usize};
+   |                      ^^^^^
+
+warning: use of deprecated module `std::u32`: all constants in this module replaced by associated constants on the type
+ --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\prim_store\storage.rs:5:37
+  |
+5 | use std::{ops, marker::PhantomData, u32};
+  |                                     ^^^
+
+warning: use of deprecated constant `std::u32::MAX`: replaced by the `MAX` associated constant on this type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\prim_store\storage.rs:41:46
+   |
+41 |     pub const INVALID: Index<T> = Index(u32::MAX, PhantomData);
+   |                                              ^^^
+
+warning: use of deprecated constant `std::u32::MAX`: replaced by the `MAX` associated constant on this type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\prim_store\storage.rs:42:45
+   |
+42 |     pub const UNUSED: Index<T> = Index(u32::MAX-1, PhantomData);
+   |                                             ^^^
+
+warning: use of deprecated module `std::u32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_backend.rs:70:16
+   |
+70 | use std::{mem, u32};
+   |                ^^^
+
+warning: use of deprecated module `std::usize`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task_graph.rs:29:11
+   |
+29 | use std::{usize, f32};
+   |           ^^^^^
+
+warning: use of deprecated module `std::usize`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task_cache.rs:17:16
+   |
+17 | use std::{mem, usize, f32, i32};
+   |                ^^^^^
+
+warning: use of deprecated module `std::i32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task_cache.rs:17:28
+   |
+17 | use std::{mem, usize, f32, i32};
+   |                            ^^^
+
+warning: use of deprecated module `std::usize`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task.rs:25:11
+   |
+25 | use std::{usize, f32, i32, u32};
+   |           ^^^^^
+
+warning: use of deprecated module `std::i32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task.rs:25:23
+   |
+25 | use std::{usize, f32, i32, u32};
+   |                       ^^^
+
+warning: use of deprecated module `std::u32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task.rs:25:28
+   |
+25 | use std::{usize, f32, i32, u32};
+   |                            ^^^
+
+warning: use of deprecated constant `std::i32::MAX`: replaced by the `MAX` associated constant on this type
+    --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task.rs:1787:58
+     |
+1787 |                         std_deviation_x.clamp(0.0, (i32::MAX / 2) as f32) * device_to_render_scale,
+     |                                                          ^^^
+
+warning: use of deprecated constant `std::i32::MAX`: replaced by the `MAX` associated constant on this type
+    --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task.rs:1788:58
+     |
+1788 |                         std_deviation_y.clamp(0.0, (i32::MAX / 2) as f32) * device_to_render_scale,
+     |                                                          ^^^
+
+warning: use of deprecated constant `std::i32::MAX`: replaced by the `MAX` associated constant on this type
+    --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task.rs:1909:58
+     |
+1909 |                         std_deviation_x.clamp(0.0, (i32::MAX / 2) as f32) * device_to_render_scale,
+     |                                                          ^^^
+
+warning: use of deprecated constant `std::i32::MAX`: replaced by the `MAX` associated constant on this type
+    --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task.rs:1910:58
+     |
+1910 |                         std_deviation_y.clamp(0.0, (i32::MAX / 2) as f32) * device_to_render_scale,
+     |                                                          ^^^
+
+warning: use of deprecated constant `std::f32::MAX`: replaced by the `MAX` associated constant on `f32`
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\renderer\debug.rs:191:30
+    |
+191 |         let mut min_x = f32::MAX;
+    |                              ^^^
+
+warning: use of deprecated constant `std::f32::MAX`: replaced by the `MAX` associated constant on `f32`
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\renderer\debug.rs:192:31
+    |
+192 |         let mut max_x = -f32::MAX;
+    |                               ^^^
+
+warning: use of deprecated constant `std::f32::MAX`: replaced by the `MAX` associated constant on `f32`
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\renderer\debug.rs:193:30
+    |
+193 |         let mut min_y = f32::MAX;
+    |                              ^^^
+
+warning: use of deprecated constant `std::f32::MAX`: replaced by the `MAX` associated constant on `f32`
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\renderer\debug.rs:194:31
+    |
+194 |         let mut max_y = -f32::MAX;
+    |                               ^^^
+
+warning: use of deprecated module `std::i32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\renderer\gpu_buffer.rs:10:10
+   |
+10 | use std::i32;
+   |          ^^^
+
+warning: use of deprecated module `std::u32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\resource_cache.rs:54:10
+   |
+54 | use std::u32;
+   |          ^^^
+
+warning: use of deprecated constant `std::u32::MAX`: replaced by the `MAX` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\resource_cache.rs:203:63
+    |
+203 |     pub const INVALID: ImageGeneration = ImageGeneration(u32::MAX);
+    |                                                               ^^^
+
+warning: use of deprecated module `std::usize`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\scene_building.rs:95:21
+   |
+95 | use std::{f32, mem, usize};
+   |                     ^^^^^
+
+warning: use of deprecated module `std::usize`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\segment.rs:54:16
+   |
+54 | use std::{cmp, usize};
+   |                ^^^^^
+
+warning: use of deprecated constant `std::usize::MAX`: replaced by the `MAX` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\segment.rs:227:42
+    |
+227 |             item_index: ItemIndex(usize::MAX),
+    |                                          ^^^
+
+warning: use of deprecated module `std::i32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\util.rs:10:11
+   |
+10 | use std::{i32, f32, fmt, ptr};
+   |           ^^^
+
+warning: use of deprecated constant `std::i32::MIN`: replaced by the `MIN` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\util.rs:997:38
+    |
+997 |             DeviceIntPoint::new(i32::MIN / 2, i32::MIN / 2),
+    |                                      ^^^
+
+warning: use of deprecated constant `std::i32::MIN`: replaced by the `MIN` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\util.rs:997:52
+    |
+997 |             DeviceIntPoint::new(i32::MIN / 2, i32::MIN / 2),
+    |                                                    ^^^
+
+warning: use of deprecated constant `std::i32::MAX`: replaced by the `MAX` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\util.rs:998:37
+    |
+998 |             DeviceIntSize::new(i32::MAX, i32::MAX),
+    |                                     ^^^
+
+warning: use of deprecated constant `std::i32::MAX`: replaced by the `MAX` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\util.rs:998:47
+    |
+998 |             DeviceIntSize::new(i32::MAX, i32::MAX),
+    |                                               ^^^
+
+warning: use of deprecated module `std::usize`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\visibility.rs:12:10
+   |
+12 | use std::usize;
+   |          ^^^^^
+
+warning: use of deprecated module `std::i32`: all constants in this module replaced by associated constants on the type
+ --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\image_tiling.rs:9:10
+  |
+9 | use std::i32;
+  |          ^^^
+
+warning: use of deprecated module `std::u64`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\intern.rs:41:16
+   |
+41 | use std::{ops, u64};
+   |                ^^^
+
+warning: use of deprecated module `std::u32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_api.rs:12:10
+   |
+12 | use std::u32;
+   |          ^^^
+
+warning: use of deprecated associated function `core::num::<impl u32>::max_value`: replaced by the `MAX` associated constant on this type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\prim_store\storage.rs:37:34
+   |
+37 |         debug_assert!(idx < u32::max_value() as usize);
+   |                                  ^^^^^^^^^
+
+warning: field `frame_id` is never read
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task_graph.rs:259:5
+    |
+246 | pub struct RenderTaskGraph {
+    |            --------------- field in this struct
+...
+259 |     frame_id: FrameId,
+    |     ^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling servo-malloc-size-of v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\malloc_size_of)
+   Compiling servo-base v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\base)
+   Compiling servo-url v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\url)
+   Compiling servo-geometry v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\geometry)
+   Compiling servo-media-streams v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\streams)
+   Compiling servo-media-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\traits)
+   Compiling servo-timers v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\timers)
+   Compiling servo-xpath v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\xpath)
+   Compiling servo-media-webrtc v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\webrtc)
+   Compiling servo-pixels v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\pixels)
+   Compiling servo-profile-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\profile)
+   Compiling servo-media-player v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\player)
+   Compiling servo-background-hang-monitor-api v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\background_hang_monitor)
+   Compiling servo-media-audio v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\audio)
+   Compiling servo-media-gstreamer-render v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\backends\gstreamer\render)
+   Compiling servo-background-hang-monitor v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\background_hang_monitor)
+   Compiling servo-fonts-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\fonts)
+   Compiling servo-storage-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\storage)
+   Compiling servo-profile v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\profile)
+   Compiling servo-embedder-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\embedder)
+   Compiling servo-webgpu-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\webgpu)
+   Compiling servo-media v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\servo-media)
+   Compiling servo-media-dummy v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\backends\dummy)
+   Compiling servo-media-gstreamer v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\backends\gstreamer)
+   Compiling servo-paint-api v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\paint)
+   Compiling servo-webxr-api v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\webxr)
+   Compiling servo-net-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\net)
+   Compiling servo-media-thread v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\media-thread)
+   Compiling servo-canvas-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\canvas)
+   Compiling servo-bluetooth-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\bluetooth)
+   Compiling servo-webxr v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\webxr)
+   Compiling servo-webgpu v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\webgpu)
+warning: `webrender` (lib) generated 62 warnings
+   Compiling servo-bluetooth v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\bluetooth)
+   Compiling servo-default-resources v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\default-resources)
+   Compiling servo-wakelock v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\wakelock)
+   Compiling servo-webdriver-server v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\webdriver_server)
+   Compiling servo-devtools-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\devtools)
+   Compiling servo-fonts v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\fonts)
+   Compiling servo-storage v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\storage)
+   Compiling servo-constellation-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\constellation)
+   Compiling servo-net v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\net)
+   Compiling servo-canvas v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\canvas)
+   Compiling servo-webgl v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\webgl)
+   Compiling servo-script-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\script)
+   Compiling servo-script-bindings v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\script_bindings)
+   Compiling servo-layout-api v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\layout)
+   Compiling servo-metrics v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\metrics)
+   Compiling servo-devtools v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\devtools)
+   Compiling servo-constellation v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\constellation)
+   Compiling servo-paint v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\paint)
+   Compiling servo-script-webcrypto v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\script_webcrypto)
+   Compiling servo-script-webgpu v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\script_webgpu)
+   Compiling servo-script v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\script)
+   Compiling servo-layout v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\layout)
+   Compiling servo v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\servo)
+   Compiling servoshell v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\ports\servoshell)
+      Timing report saved to C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\target\cargo-timings\cargo-timing-20261119T233759201Z-074f00052dcf6a55.html
+    Finished `release` profile [optimized] target(s) in 4m 21s

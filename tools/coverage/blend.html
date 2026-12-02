@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>blend modes</title>
+<style>
+  html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #ffffff; }
+  .row { position: absolute; left: 0; width: 100%; height: 140px; }
+  .row > div { position: absolute; top: 20px; width: 140px; height: 100px; }
+  .row .base { background: linear-gradient(90deg, #3050c0, #f0f0f0); }
+  #r1 { top: 0; }
+  #r1 .base { left: 20px; width: 760px; height: 100px; background: #4060d0; }
+  #r1 .m { background: #e03040; mix-blend-mode: multiply; }
+  #r1 .s { background: #e03040; mix-blend-mode: screen; }
+  #r1 .o { background: #e03040; mix-blend-mode: overlay; }
+  #r1 .d { background: #e03040; mix-blend-mode: difference; }
+  #r1 .l { background: #e03040; mix-blend-mode: lighten; }
+  #r1 .m { left: 20px; } #r1 .s { left: 180px; } #r1 .o { left: 340px; }
+  #r1 .d { left: 500px; } #r1 .l { left: 660px; }
+  #r2 { top: 140px; }
+  #r2 .base { left: 20px; width: 760px; height: 100px; background: #c0c040; }
+  #r2 .darken { background: #3080c0; mix-blend-mode: darken; }
+  #r2 .x { background: #3080c0; mix-blend-mode: exclusion; }
+  #r2 .h { background: #3080c0; mix-blend-mode: hard-light; }
+  #r2 .so { background: #3080c0; mix-blend-mode: soft-light; }
+  #r2 .co { background: #3080c0; mix-blend-mode: color-dodge; }
+  #r2 .darken { left: 20px; } #r2 .x { left: 180px; } #r2 .h { left: 340px; }
+  #r2 .so { left: 500px; } #r2 .co { left: 660px; }
+  #r3 { top: 280px; }
+  #r3 .base { left: 20px; width: 760px; height: 100px; background: #ff8800; }
+  #r3 .b { background: #0088ff; mix-blend-mode: burn; }
+  #r3 .c { background: #0088ff; mix-blend-mode: color-burn; }
+  #r3 .hue { background: #0088ff; mix-blend-mode: hue; }
+  #r3 .sat { background: #0088ff; mix-blend-mode: saturation; }
+  #r3 .lum { background: #0088ff; mix-blend-mode: luminosity; }
+  #r3 .b { left: 20px; } #r3 .c { left: 180px; } #r3 .hue { left: 340px; }
+  #r3 .sat { left: 500px; } #r3 .lum { left: 660px; }
+</style>
+</head>
+<body>
+<div id="r1" class="row"><div class="base"></div><div class="m"></div><div class="s"></div><div class="o"></div><div class="d"></div><div class="l"></div></div>
+<div id="r2" class="row"><div class="base"></div><div class="darken"></div><div class="x"></div><div class="h"></div><div class="so"></div><div class="co"></div></div>
+<div id="r3" class="row"><div class="base"></div><div class="b"></div><div class="c"></div><div class="hue"></div><div class="sat"></div><div class="lum"></div></div>
+</body>
+</html>

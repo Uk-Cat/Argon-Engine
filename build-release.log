@@ -1,0 +1,1151 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling serde_core v1.0.229
+   Compiling cfg-if v1.0.5
+   Compiling serde v1.0.229
+   Compiling libm v0.2.16
+   Compiling windows-link v0.2.1
+   Compiling autocfg v1.5.1
+   Compiling typenum v1.20.1
+   Compiling winnow v1.0.5
+   Compiling rand_core v0.10.1
+   Compiling getrandom v0.4.1
+   Compiling heck v0.5.0
+   Compiling log v0.4.35
+   Compiling toml_writer v1.2.0+spec-1.1.0
+   Compiling fastrand v2.5.0
+   Compiling find-msvc-tools v0.1.15
+   Compiling shlex v2.0.1
+   Compiling foldhash v0.2.0
+   Compiling stable_deref_trait v1.2.1
+   Compiling num-traits v0.2.19
+   Compiling windows-sys v0.61.2
+   Compiling equivalent v1.0.3
+   Compiling libc v0.2.191
+   Compiling once_cell v1.21.4
+   Compiling memchr v2.8.3
+   Compiling jobserver v0.1.35
+   Compiling subtle v2.6.1
+   Compiling cc v1.11.1
+   Compiling version_check v0.9.5
+   Compiling writeable v0.6.4
+   Compiling pin-project-lite v0.2.17
+   Compiling litemap v0.8.3
+   Compiling cmov v0.5.4
+   Compiling scopeguard v1.2.0
+   Compiling pkg-config v0.3.34
+   Compiling toml_parser v1.1.5+spec-1.1.0
+   Compiling ctutils v0.4.8
+   Compiling siphasher v1.0.4
+   Compiling thiserror v2.0.21
+   Compiling phf_shared v0.14.0
+   Compiling futures-core v0.3.34
+   Compiling zmij v1.0.23
+   Compiling syn v2.0.119
+   Compiling syn v3.0.4
+   Compiling itoa v1.0.18
+   Compiling icu_properties_data v2.1.2
+   Compiling phf_generator v0.14.0
+   Compiling crc32fast v1.5.5
+   Compiling futures-sink v0.3.34
+   Compiling crossbeam-utils v0.8.23
+   Compiling parking_lot_core v0.9.12
+   Compiling rustversion v1.0.23
+   Compiling slab v0.4.12
+   Compiling futures-channel v0.3.34
+   Compiling either v1.19.0
+   Compiling khronos_api v3.1.0
+   Compiling static_assertions v1.1.0
+   Compiling ident_case v1.0.1
+   Compiling winapi-util v0.1.11
+   Compiling windows-strings v0.5.1
+   Compiling windows-result v0.4.1
+   Compiling rayon-core v1.13.0
+   Compiling hashbrown v0.17.1
+   Compiling xml-rs v0.8.29
+   Compiling serde_spanned v1.1.3
+   Compiling toml_datetime v1.1.3+spec-1.1.0
+   Compiling same-file v1.0.6
+   Compiling simd-adler32 v0.3.10
+   Compiling num-integer v0.1.47
+   Compiling toml v1.1.8+spec-1.1.0
+   Compiling bitflags v2.13.2
+   Compiling walkdir v2.5.0
+   Compiling indexmap v2.14.2
+   Compiling icu_locale_data v2.1.2
+   Compiling adler2 v2.0.1
+   Compiling encoding_rs v0.8.44
+   Compiling miniz_oxide v0.8.9
+   Compiling windows-threading v0.2.1
+   Compiling new_debug_unreachable v1.0.6
+   Compiling phf_codegen v0.14.0
+   Compiling gl_generator v0.14.0
+   Compiling simdutf8 v0.1.5
+   Compiling fnv v1.0.7
+   Compiling multiversion_no_op v1.0.0
+   Compiling crossbeam-epoch v0.9.21
+   Compiling precomputed-hash v0.1.1
+   Compiling core_detect v1.0.0
+   Compiling string_cache_codegen v0.11.2
+   Compiling generic-array v0.14.7
+   Compiling tracing-core v0.1.36
+   Compiling utf_types v1.0.0
+   Compiling crossbeam-deque v0.8.8
+   Compiling percent-encoding v2.3.2
+   Compiling flate2 v1.1.9
+   Compiling utf8_iter v1.1.0
+   Compiling icu_normalizer_data v2.1.1
+   Compiling sha1_smol v1.0.1
+   Compiling fdeflate v0.3.7
+   Compiling httparse v1.10.1
+   Compiling linebender_resource_handle v0.1.1
+   Compiling uuid v1.26.1
+   Compiling tracing v0.1.44
+   Compiling core_maths v0.1.1
+   Compiling winapi v0.3.9
+   Compiling png v0.18.1
+   Compiling num_cpus v1.17.0
+   Compiling form_urlencoded v1.2.2
+   Compiling atomic-waker v1.1.2
+   Compiling icu_segmenter_data v2.1.1
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling dtoa v1.0.11
+   Compiling web_atoms v0.3.0
+   Compiling stylo v0.24.0 (https://github.com/servo/stylo?rev=53f67a4d1486efcd742ec3a700fa3f89f45fec7a#53f67a4d)
+   Compiling aho-corasick v1.1.5
+   Compiling digest v0.10.7
+   Compiling dtoa-short v0.3.5
+   Compiling rustc-hash v2.1.3
+   Compiling try-lock v0.2.5
+   Compiling regex-syntax v0.8.11
+   Compiling httpdate v1.0.3
+   Compiling synstructure v0.13.2
+   Compiling darling_core v0.20.11
+   Compiling cpufeatures v0.2.17
+   Compiling want v0.3.2
+   Compiling rayon v1.12.0
+   Compiling crossbeam-channel v0.5.17
+   Compiling weezl v0.1.12
+   Compiling time-core v0.1.9
+   Compiling zune-core v0.5.3
+   Compiling atomic_refcell v0.1.14
+   Compiling byteorder-lite v0.1.0
+   Compiling smallbitvec v2.6.1
+   Compiling mime v0.3.17
+   Compiling num-conv v0.2.2
+   Compiling base64 v0.23.1
+   Compiling quick-error v2.0.1
+   Compiling unicode-segmentation v1.13.3
+   Compiling serde_derive v1.0.229
+   Compiling bytemuck_derive v1.12.1
+   Compiling displaydoc v0.2.7
+   Compiling zerovec-derive v0.11.7
+   Compiling thiserror-impl v2.0.21
+   Compiling zerofrom-derive v0.1.7
+   Compiling yoke-derive v0.8.2
+   Compiling zeroize_derive v1.5.0
+   Compiling windows-interface v0.59.3
+   Compiling bytemuck v1.25.2
+   Compiling zeroize v1.9.1
+   Compiling windows-implement v0.60.2
+   Compiling multiversion-macros v0.9.2
+   Compiling phf_macros v0.14.0
+   Compiling hybrid-array v0.4.15
+   Compiling mio v1.2.4
+   Compiling socket2 v0.6.5
+   Compiling tokio-macros v2.7.2
+   Compiling darling_macro v0.20.11
+   Compiling zerofrom v0.1.8
+   Compiling windows-core v0.62.2
+   Compiling color v0.3.3
+   Compiling phf v0.14.0
+   Compiling yoke v0.8.3
+   Compiling font-types v0.12.7
+   Compiling darling v0.20.11
+   Compiling derive_more-impl v2.1.1
+   Compiling cssparser-macros v0.7.1
+   Compiling regex-automata v0.4.18
+   Compiling color_quant v1.1.0
+   Compiling zerovec v0.11.8
+   Compiling zerotrie v0.2.5
+   Compiling crypto-common v0.2.2
+   Compiling multiversion v0.9.2
+   Compiling block-buffer v0.12.1
+   Compiling gif v0.14.2
+   Compiling to_shmem_derive v0.3.0 (https://github.com/servo/stylo?rev=53f67a4d1486efcd742ec3a700fa3f89f45fec7a#53f67a4d)
+   Compiling windows-collections v0.3.2
+   Compiling windows-numerics v0.3.1
+   Compiling windows-future v0.3.2
+   Compiling malloc_size_of_derive v0.1.3
+   Compiling image-webp v0.2.4
+   Compiling time-macros v0.2.32
+   Compiling zune-jpeg v0.5.15
+   Compiling deranged v0.5.9
+   Compiling glslopt v0.1.14
+   Compiling smallvec v1.16.5
+   Compiling allocator-api2 v0.2.21
+   Compiling tinystr v0.8.4
+   Compiling potential_utf v0.1.6
+   Compiling euclid v0.22.14
+   Compiling icu_locale_core v2.3.0
+   Compiling icu_collections v2.1.1
+   Compiling arrayvec v0.7.8
+   Compiling unicode-bidi v0.3.18
+   Compiling bytes v1.12.1
+   Compiling lock_api v0.4.14
+   Compiling polycool v0.4.0
+   Compiling parking_lot v0.12.5
+   Compiling windows v0.62.2
+   Compiling app_units v0.7.8
+   Compiling http v1.5.0
+   Compiling kurbo v0.13.1
+   Compiling string_cache v0.11.0
+   Compiling tokio v1.54.1
+   Compiling cssparser v0.38.0
+   Compiling derive_more v2.1.1
+   Compiling icu_provider v2.3.1
+   Compiling thin-vec v0.2.21
+   Compiling servo_arc v0.6.0 (https://github.com/servo/stylo?rev=53f67a4d1486efcd742ec3a700fa3f89f45fec7a#53f67a4d)
+   Compiling regex v1.13.1
+   Compiling slotmap v1.1.1
+   Compiling icu_properties v2.1.2
+   Compiling icu_locale v2.1.1
+   Compiling icu_normalizer v2.1.1
+   Compiling http-body v1.1.0
+   Compiling peniko v0.6.1
+   Compiling to_shmem v0.8.0 (https://github.com/servo/stylo?rev=53f67a4d1486efcd742ec3a700fa3f89f45fec7a#53f67a4d)
+   Compiling icu_segmenter v2.1.2
+   Compiling base64 v0.22.1
+   Compiling idna_adapter v1.2.1
+   Compiling idna v1.1.0
+   Compiling powerfmt v0.2.1
+   Compiling float-cmp v0.9.0
+   Compiling selectors v0.43.0 (https://github.com/servo/stylo?rev=53f67a4d1486efcd742ec3a700fa3f89f45fec7a#53f67a4d)
+   Compiling strict-num v0.1.1
+   Compiling time v0.3.55
+   Compiling url v2.5.8
+   Compiling headers-core v0.3.0
+   Compiling tendril v0.5.1
+   Compiling read-fonts v0.46.0
+   Compiling wio v0.2.2
+   Compiling peek-poke-derive v0.3.0 (C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\peek-poke\peek-poke-derive)
+   Compiling sha1 v0.10.6
+   Compiling stylo_static_prefs v0.24.0 (https://github.com/servo/stylo?rev=53f67a4d1486efcd742ec3a700fa3f89f45fec7a#53f67a4d)
+   Compiling stylo_atoms v0.24.0 (https://github.com/servo/stylo?rev=53f67a4d1486efcd742ec3a700fa3f89f45fec7a#53f67a4d)
+   Compiling serde_bytes v0.11.19
+   Compiling byteorder v1.5.0
+   Compiling lazy_static v1.5.1
+   Compiling void v1.0.2
+   Compiling arrayref v0.3.9
+   Compiling webrender_build v0.70.1 (C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender_build)
+   Compiling tiny-skia-path v0.12.0
+   Compiling stylo_malloc_size_of v0.24.0 (https://github.com/servo/stylo?rev=53f67a4d1486efcd742ec3a700fa3f89f45fec7a#53f67a4d)
+   Compiling peek-poke v0.3.0 (C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\peek-poke)
+   Compiling headers v0.4.2
+   Compiling markup5ever v0.40.0
+   Compiling build-parallel v0.1.2
+   Compiling wr_malloc_size_of v0.2.2 (C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\wr_malloc_size_of)
+   Compiling guillotiere v0.7.0
+   Compiling read-fonts v0.41.0
+   Compiling zeitstempel v0.2.2
+   Compiling strum_macros v0.28.0
+   Compiling gleam v0.15.1
+   Compiling cookie v0.18.2
+   Compiling tinyvec v1.13.3
+   Compiling unic-common v0.9.0
+   Compiling fearless_simd v0.4.1
+   Compiling unic-char-range v0.9.0
+   Compiling memmap2 v0.9.12
+   Compiling unic-char-property v0.9.0
+   Compiling unic-ucd-version v0.9.0
+   Compiling fontdb v0.24.0
+   Compiling webrender_api v0.70.0 (C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender_api)
+   Compiling dwrote v0.11.5
+   Compiling svgtypes v0.16.2
+   Compiling cobs v0.3.0
+   Compiling itertools v0.14.0
+   Compiling roxmltree v0.21.2
+   Compiling simplecss v0.2.2
+   Compiling tokio-util v0.7.20
+   Compiling strum v0.28.0
+   Compiling imagesize v0.15.0
+   Compiling tracy-rs v0.1.2
+   Compiling unicode-vo v0.1.0
+   Compiling rand_core v0.6.4
+   Compiling unicode-script v0.5.9
+   Compiling servo-allocator v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\allocator)
+   Compiling h2 v0.4.20
+   Compiling xmlwriter v0.1.0
+   Compiling data-url v0.3.2
+   Compiling pico-args v0.5.0
+   Compiling svg_fmt v0.4.5
+   Compiling rand v0.8.7
+   Compiling etagere v0.2.15
+   Compiling postcard v1.1.3
+   Compiling stylo_traits v0.24.0 (https://github.com/servo/stylo?rev=53f67a4d1486efcd742ec3a700fa3f89f45fec7a#53f67a4d)
+   Compiling vello_common v0.2.0
+   Compiling unic-ucd-ident v0.9.0
+   Compiling tiny-skia v0.12.0
+   Compiling stylo_dom v0.24.0 (https://github.com/servo/stylo?rev=53f67a4d1486efcd742ec3a700fa3f89f45fec7a#53f67a4d)
+   Compiling plane-split v0.18.0
+   Compiling uluru v3.1.0
+   Compiling bincode v1.3.3
+   Compiling stylo_derive v0.24.0 (https://github.com/servo/stylo?rev=53f67a4d1486efcd742ec3a700fa3f89f45fec7a#53f67a4d)
+   Compiling rgb v0.8.53
+   Compiling num-derive v0.4.2
+   Compiling ordered-channel v1.2.0
+   Compiling sha2 v0.10.9
+   Compiling thread_local v1.1.10
+   Compiling wr_glyph_rasterizer v0.70.1 (C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\wr_glyph_rasterizer)
+   Compiling topological-sort v0.1.0
+   Compiling content-security-policy v0.9.0
+   Compiling urlpattern v0.3.0
+   Compiling skrifa v0.44.0
+   Compiling taffy v0.15.1
+   Compiling hyper v1.12.0
+   Compiling keyboard-types v0.8.3
+   Compiling glifo v0.3.0
+   Compiling vello_cpu v0.2.0
+   Compiling skrifa v0.49.0
+   Compiling harfrust v0.15.0
+   Compiling servo-hyper-serde v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\hyper_serde)
+   Compiling enumn v0.1.14
+   Compiling futures-macro v0.3.34
+   Compiling serde_json v1.0.154
+   Compiling accesskit v0.24.0
+   Compiling futures-io v0.3.34
+   Compiling futures-task v0.3.34
+   Compiling futures-util v0.3.34
+   Compiling toml_edit v0.25.18+spec-1.1.0
+   Compiling getrandom v0.3.4
+   Compiling target-lexicon v0.13.5
+   Compiling proc-macro-crate v3.5.0
+   Compiling servo-config-macro v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\config\macro)
+   Compiling const-oid v0.10.3
+   Compiling num_enum_derive v0.7.6
+   Compiling system-deps v9.0.1
+   Compiling cfg-expr v0.20.10
+   Compiling usvg v0.50.0
+   Compiling version-compare v0.2.1
+   Compiling strsim v0.11.1
+   Compiling num_enum v0.7.6
+   Compiling servo-config v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\config)
+   Compiling cfg_aliases v0.2.2
+   Compiling cpufeatures v0.3.1
+   Compiling digest v0.11.3
+   Compiling pxfm v0.1.30
+   Compiling tempfile v3.23.0
+   Compiling tower-service v0.3.3
+   Compiling resvg v0.50.0
+   Compiling unicase v2.10.0
+   Compiling raw-window-handle v0.6.2
+   Compiling mime_guess v2.0.5
+   Compiling ipnet v2.12.2
+   Compiling hyper-util v0.1.21
+   Compiling pin-project-internal v1.1.13
+   Compiling cookie v0.16.2
+   Compiling thiserror v1.0.69
+   Compiling ryu v1.0.23
+   Compiling serde_urlencoded v0.7.1
+   Compiling pin-project v1.1.13
+   Compiling http-body-util v0.1.5
+   Compiling block-padding v0.4.2
+   Compiling thiserror-impl v1.0.69
+   Compiling scoped-tls v1.0.1
+   Compiling inout v0.2.6
+   Compiling warp v0.4.3
+   Compiling hashbrown v0.16.1
+   Compiling moxcms v0.8.1
+   Compiling cmake v0.1.58
+   Compiling dunce v1.0.5
+   Compiling fs_extra v1.3.0
+   Compiling servo-embedder-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\embedder)
+   Compiling webdriver v0.54.0
+   Compiling aws-lc-sys v0.47.0
+   Compiling ipc-channel v0.23.1
+   Compiling inventory v0.3.25
+   Compiling cipher v0.5.2
+   Compiling glow v0.17.0
+   Compiling aws-lc-rs v1.19.0
+   Compiling image v0.25.10
+   Compiling once_cell_polyfill v1.70.2
+   Compiling anstyle v1.0.14
+   Compiling utf8parse v0.2.2
+   Compiling base64ct v1.8.3
+   Compiling anstyle-wincon v3.0.11
+   Compiling anstyle-parse v1.0.0
+   Compiling anstyle-query v1.1.5
+   Compiling vcpkg v0.2.15
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling colorchoice v1.0.5
+   Compiling zerocopy v0.8.63
+   Compiling anstream v1.0.0
+   Compiling rustls-pki-types v1.16.0
+   Compiling zerocopy-derive v0.8.63
+   Compiling dpi v0.1.2
+   Compiling clap_lex v1.1.1
+   Compiling glob v0.3.4
+   Compiling clap_builder v4.6.7
+   Compiling surfman v0.14.0
+   Compiling toml_datetime v0.7.5+spec-1.1.0
+   Compiling rustls v0.23.46
+   Compiling winnow v0.7.15
+   Compiling cbindgen v0.29.4
+   Compiling untrusted v0.9.0
+   Compiling pem-rfc7468 v1.0.0
+   Compiling chacha20 v0.10.2
+   Compiling der v0.8.3
+   Compiling toml v0.9.12+spec-1.1.0
+   Compiling glib-sys v0.22.9
+   Compiling clap v4.6.7
+   Compiling cpubits v0.1.1
+   Compiling gobject-sys v0.22.9
+   Compiling darling_core v0.24.1
+   Compiling servo-tracing v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\servo_tracing)
+   Compiling spki v0.8.1
+   Compiling rand v0.10.3
+   Compiling itertools v0.15.0
+   Compiling libz-sys v1.1.33
+   Compiling profiling v1.0.18
+   Compiling rustc-hash v1.1.0
+   Compiling half v2.7.1
+   Compiling naga-types v30.0.1
+   Compiling pkcs8 v0.11.0
+   Compiling gstreamer-sys v0.25.4
+   Compiling naga v30.0.1
+   Compiling libloading v0.8.9
+   Compiling bit-vec v0.9.1
+   Compiling ash v0.38.0+1.3.281
+   Compiling unicode-width v0.2.3
+   Compiling bit-set v0.10.0
+   Compiling codespan-reporting v0.13.1
+   Compiling glutin_wgl_sys v0.6.1
+   Compiling spirv v0.4.0+sdk-1.4.341.0
+   Compiling sys-locale v0.3.2
+   Compiling khronos-egl v6.0.0
+   Compiling icu_casemap_data v2.1.1
+   Compiling wgpu-types v30.0.1
+   Compiling darling_macro v0.24.1
+   Compiling crypto-bigint v0.7.11
+   Compiling wgpu-hal v30.0.1
+   Compiling darling v0.24.1
+   Compiling presser v0.3.1
+   Compiling serde_with_macros v3.24.0
+   Compiling paste v1.0.15
+   Compiling clang-sys v1.9.1
+   Compiling rtsan-standalone-sys v0.3.0
+   Compiling serde_with v3.24.0
+   Compiling futures-executor v0.3.34
+   Compiling hmac v0.13.0
+   Compiling ordered-float v5.5.1
+   Compiling range-alloc v0.1.5
+   Compiling strength_reduce v0.2.4
+   Compiling alloc-no-stdlib v3.0.0
+   Compiling transpose v0.2.3
+   Compiling alloc-stdlib v0.3.0
+   Compiling icu_casemap v2.1.1
+   Compiling wgpu-core v30.0.1
+   Compiling primal-check v0.3.4
+   Compiling num-complex v0.4.6
+   Compiling ff v0.14.0
+   Compiling macro_rules_attribute-proc_macro v0.2.2
+   Compiling minimal-lexical v0.2.1
+   Compiling rtsan-standalone v0.3.0
+   Compiling litrs v1.0.1
+   Compiling nom v7.1.3
+   Compiling macro_rules_attribute v0.2.2
+   Compiling rustfft v6.4.1
+   Compiling mozjs_icu_collections v153.7.0
+   Compiling document-features v0.2.12
+   Compiling brotli-decompressor v6.3.1
+   Compiling signature v3.0.0
+   Compiling rtsan-standalone-macros v0.3.0
+   Compiling bindgen v0.72.1
+   Compiling foldhash v0.1.5
+   Compiling hashbrown v0.15.5
+   Compiling itertools v0.13.0
+   Compiling cexpr v0.6.0
+   Compiling group v0.14.0
+   Compiling gio-sys v0.22.9
+   Compiling mozjs_icu_normalizer_data v153.7.0
+   Compiling fixedbitset v0.5.7
+   Compiling shlex v1.3.0
+   Compiling base16ct v1.0.0
+   Compiling sec1 v0.8.1
+   Compiling petgraph v0.8.3
+   Compiling hkdf v0.13.0
+   Compiling gstreamer-base-sys v0.25.4
+   Compiling keccak v0.2.2
+   Compiling sponge-cursor v0.1.0
+   Compiling servo-media-derive v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\servo-media-derive)
+   Compiling speexdsp-resampler v0.1.0
+   Compiling wuff-capi v0.2.0
+   Compiling realfft v3.5.1
+   Compiling byte-slice-cast v1.2.3
+   Compiling fft-convolver v0.4.0
+   Compiling icu_calendar_data v2.1.1
+   Compiling elliptic-curve v0.14.3
+   Compiling mozjs_utf8_iter v153.7.0
+   Compiling mozjs_utf16_iter v153.7.0
+   Compiling write16 v1.0.0
+   Compiling glib-macros v0.22.9
+   Compiling pastey v0.2.3
+   Compiling mozjs_icu_collator_data v153.7.0
+   Compiling icu_time_data v2.1.1
+   Compiling option-operations v0.6.1
+   Compiling mozjs_icu_normalizer v153.7.0
+   Compiling wgpu-naga-bridge v30.0.1
+   Compiling wuff v0.2.10
+   Compiling mozjs_collator_glue v153.7.0
+   Compiling mozjs_locale_glue v153.7.0
+   Compiling mozjs_unicode_bidi_ffi v153.7.0
+   Compiling mozjs_normalizer_glue v153.7.0
+   Compiling gpu-allocator v0.28.0
+   Compiling mozjs_properties_glue v153.7.0
+   Compiling glib v0.22.10
+   Compiling fontsan v0.7.0
+   Compiling calendrical_calculations v0.2.4
+   Compiling num-rational v0.4.2
+   Compiling harfbuzz-sys v0.8.0
+   Compiling zstd-sys v2.1.2+zstd.1.5.7
+   Compiling kstring v2.0.5
+   Compiling filetime v0.2.29
+   Compiling strck v1.0.0
+   Compiling semver v1.0.28
+   Compiling muldiv v1.0.1
+   Compiling ixdtf v0.6.7
+   Compiling encoding_c_mem v0.2.6
+   Compiling encoding_c v0.9.8
+   Compiling diplomat_core v0.14.0
+   Compiling rustc_version v0.4.1
+   Compiling icu_calendar v2.1.1
+   Compiling tar v0.4.46
+   Compiling servo-script-bindings v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\script_bindings)
+   Compiling ohos-deviceinfo-sys v0.1.8
+   Compiling mozjs_sys v153.7.0-0
+   Compiling ohos-deviceinfo v0.1.0
+   Compiling mozjs_icu_collator v153.7.0
+   Compiling diplomat v0.14.0
+   Compiling icu_time v2.1.1
+   Compiling curve25519-dalek v5.0.0
+   Compiling shake v0.1.0
+   Compiling primefield v0.14.0
+   Compiling libsqlite3-sys v0.36.0
+   Compiling hashlink v0.11.1
+   Compiling wgpu-core-deps-windows-linux-android v30.0.1
+   Compiling sha2 v0.11.1
+   Compiling sha1 v0.11.0
+   Compiling html5ever v0.40.1
+   Compiling icu_provider_adapters v2.1.1
+   Compiling universal-hash v0.6.1
+   Compiling arraystring v0.3.0
+   Compiling gstreamer v0.25.4
+   Compiling diplomat-runtime v0.14.0
+   Compiling zstd-safe v8.2.0
+   Compiling unicode-properties v0.1.5
+   Compiling prettyplease v0.2.37
+   Compiling icu_capi v2.1.2
+   Compiling wnaf v0.14.1
+   Compiling brotli v9.1.1
+   Compiling rfc6979 v0.6.0
+   Compiling curve25519-dalek-derive v0.1.1
+   Compiling nom v8.0.0
+   Compiling windows_x86_64_msvc v0.52.6
+   Compiling heck v0.4.1
+   Compiling jiff-tzdb v1.0.0
+   Compiling jiff-tzdb-platform v1.0.0
+   Compiling sea-query-derive v1.0.0
+   Compiling ecdsa v0.17.0
+   Compiling primeorder v0.14.0
+   Compiling aead v0.6.1
+   Compiling gstreamer-video-sys v0.25.4
+   Compiling gstreamer-sdp-sys v0.25.4
+   Compiling module-lattice v0.2.4
+   Compiling jiff-core v1.0.0
+   Compiling fallible-iterator v0.3.0
+   Compiling fallible-streaming-iterator v0.1.9
+   Compiling openxr-sys v0.13.1
+   Compiling servo-dom-struct v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\dom_struct)
+   Compiling zstd v0.14.3
+   Compiling gstreamer-base v0.25.4
+   Compiling jiff v1.0.0
+   Compiling sea-query v1.0.2
+   Compiling polyval v0.7.3
+   Compiling hash2curve v0.14.0
+   Compiling sha3 v0.12.0
+   Compiling ed448 v0.5.0
+   Compiling aes v0.9.4
+   Compiling webpki-roots v1.0.12
+   Compiling phc v0.6.1
+   Compiling xml5ever v0.40.0
+   Compiling kem v0.3.0
+   Compiling mozjs v0.27.0
+   Compiling font-types v0.11.3
+   Compiling fearless_simd v0.3.0
+   Compiling servo-deny-public-fields v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\deny_public_fields)
+   Compiling servo-jstraceable-derive v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\jstraceable_derive)
+   Compiling ahash v0.8.12
+   Compiling rustc-demangle v0.1.28
+   Compiling compression-core v0.4.34
+   Compiling fst v0.4.7
+   Compiling data-encoding v2.11.1
+   Compiling backtrace v0.3.76
+   Compiling compression-codecs v0.4.47
+   Compiling read-fonts v0.37.0
+   Compiling ml-kem v0.3.4
+   Compiling vello_common v0.0.6
+   Compiling password-hash v0.6.1
+   Compiling ed448-goldilocks v0.14.0-pre.15
+   Compiling ghash v0.6.0
+   Compiling windows-targets v0.52.6
+   Compiling x25519-dalek v3.0.0
+   Compiling poly1305 v0.9.1
+   Compiling mozangle v0.7.1
+   Compiling ed25519 v3.0.0
+   Compiling crypto-primes v0.7.2
+   Compiling futures v0.3.34
+   Compiling pkcs1 v0.8.0
+   Compiling ctr v0.10.1
+   Compiling rusqlite v0.38.0
+   Compiling blake2 v0.11.0
+   Compiling gstreamer-audio-sys v0.25.4
+   Compiling gstreamer-play-sys v0.25.4
+   Compiling gstreamer-app-sys v0.25.4
+   Compiling gstreamer-webrtc-sys v0.25.4
+   Compiling winit v0.30.13
+   Compiling dbl v0.5.0
+   Compiling emath v0.34.3
+   Compiling trait-set v0.5.0
+   Compiling libloading v0.9.0
+   Compiling tower-layer v0.3.3
+   Compiling sea-query-rusqlite v0.8.0
+   Compiling servo-script-webcrypto v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\script_webcrypto)
+   Compiling servo-script-webgpu v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\script_webgpu)
+   Compiling sync_wrapper v1.0.2
+   Compiling error-code v3.4.0
+   Compiling openxr v0.21.1
+   Compiling tower v0.5.3
+   Compiling ecolor v0.34.3
+   Compiling clipboard-win v5.4.3
+   Compiling ocb3 v0.2.0
+   Compiling skrifa v0.40.0
+   Compiling argon2 v0.6.0
+   Compiling aes-gcm v0.11.1
+   Compiling rsa v0.10.0
+   Compiling ed25519-dalek v3.0.0
+   Compiling chacha20poly1305 v0.11.0
+   Compiling x-wing v0.1.1
+   Compiling x448 v0.14.0-pre.12
+   Compiling windows-sys v0.52.0
+   Compiling vello_cpu v0.0.6
+   Compiling async-compression v0.4.52
+   Compiling aes-kw v0.3.1
+   Compiling ml-dsa v0.1.2
+   Compiling p521 v0.14.0
+   Compiling p384 v0.14.0
+   Compiling p256 v0.14.0
+   Compiling nom-language v0.1.0
+   Compiling k12 v0.5.1
+   Compiling cshake v0.2.1
+   Compiling pbkdf2 v0.13.0
+   Compiling cbc v0.2.1
+   Compiling accesskit_consumer v0.35.0
+   Compiling tokio-stream v0.1.19
+   Compiling quick_cache v0.7.0
+   Compiling async-recursion v1.2.0
+   Compiling cursor-icon v1.2.0
+   Compiling smol_str v0.2.2
+   Compiling self_cell v1.3.0
+   Compiling nohash-hasher v0.2.0
+   Compiling imsz v0.4.1
+   Compiling servo-script v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\script)
+   Compiling epaint_default_fonts v0.34.3
+   Compiling anstyle-parse v0.2.7
+   Compiling epaint v0.34.3
+   Compiling accesskit_windows v0.32.1
+   Compiling nom-rfc8288 v0.4.0
+   Compiling servo-devtools v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\devtools)
+   Compiling arboard v3.7.0
+   Compiling gstreamer-video v0.25.4
+   Compiling gstreamer-sdp v0.25.3
+   Compiling servo-webvtt v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\webvtt)
+   Compiling chardetng v1.0.0
+   Compiling memoffset v0.9.1
+   Compiling jiff-core v0.1.4
+   Compiling hex v0.3.2
+   Compiling buf-read-ext v0.4.0
+   Compiling swapper v0.1.0
+   Compiling anstream v0.6.21
+   Compiling blurmock v0.1.3
+   Compiling jiff v0.2.42
+   Compiling accesskit_winit v0.32.2
+   Compiling gstreamer-webrtc v0.25.4
+   Compiling gstreamer-app v0.25.2
+   Compiling gstreamer-play v0.25.0
+   Compiling gstreamer-audio v0.25.4
+   Compiling egui v0.34.3
+   Compiling env_filter v0.1.4
+   Compiling winresource v0.1.34
+   Compiling unicode_categories v0.1.1
+   Compiling gilrs v0.11.1
+   Compiling rfd v0.18.0
+   Compiling option-ext v0.2.0
+   Compiling web-time v1.1.0
+   Compiling dirs-sys v0.5.0
+   Compiling servoshell v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\ports\servoshell)
+   Compiling env_logger v0.11.8
+   Compiling gilrs-core v0.6.7
+   Compiling bpaf_derive v0.5.26
+   Compiling vec_map v0.8.2
+   Compiling dirs v7.0.0
+   Compiling bpaf v0.9.28
+   Compiling egui-winit v0.34.3
+   Compiling webrender v0.70.1 (C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender)
+   Compiling egui_glow v0.34.3
+warning: use of deprecated constant `std::f64::NAN`: replaced by the `NAN` associated constant on `f64`
+    --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\profiler.rs:1559:30
+     |
+1559 |             value: std::f64::NAN,
+     |                              ^^^
+     |
+     = note: `#[warn(deprecated)]` on by default
+
+warning: use of deprecated constant `std::f64::NAN`: replaced by the `NAN` associated constant on `f64`
+    --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\profiler.rs:1649:32
+     |
+1649 |         self.value = std::f64::NAN;
+     |                                ^^^
+
+warning: use of deprecated constant `std::f64::MIN`: replaced by the `MIN` associated constant on `f64`
+    --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\profiler.rs:1662:39
+     |
+1662 |             self.next_max = std::f64::MIN;
+     |                                       ^^^
+
+warning: use of deprecated module `std::i32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\batch.rs:37:16
+   |
+37 | use std::{f32, i32, usize};
+   |                ^^^
+
+warning: use of deprecated module `std::usize`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\batch.rs:37:21
+   |
+37 | use std::{f32, i32, usize};
+   |                     ^^^^^
+
+warning: use of deprecated constant `std::usize::MAX`: replaced by the `MAX` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\batch.rs:326:41
+    |
+326 |             current_batch_index: usize::MAX,
+    |                                         ^^^
+
+warning: use of deprecated constant `std::usize::MAX`: replaced by the `MAX` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\batch.rs:335:43
+    |
+335 |         self.current_batch_index = usize::MAX;
+    |                                           ^^^
+
+warning: use of deprecated constant `std::usize::MAX`: replaced by the `MAX` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\batch.rs:351:47
+    |
+351 |            self.current_batch_index == usize::MAX ||
+    |                                               ^^^
+
+warning: use of deprecated constant `std::usize::MAX`: replaced by the `MAX` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\batch.rs:423:41
+    |
+423 |             current_batch_index: usize::MAX,
+    |                                         ^^^
+
+warning: use of deprecated constant `std::usize::MAX`: replaced by the `MAX` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\batch.rs:432:43
+    |
+432 |         self.current_batch_index = usize::MAX;
+    |                                           ^^^
+
+warning: use of deprecated constant `std::usize::MAX`: replaced by the `MAX` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\batch.rs:454:68
+    |
+454 |         if is_large_occluder || self.current_batch_index == usize::MAX ||
+    |                                                                    ^^^
+
+warning: use of deprecated module `std::u32`: all constants in this module replaced by associated constants on the type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\clip.rs:114:22
+    |
+114 | use std::{iter, ops, u32, mem};
+    |                      ^^^
+
+warning: use of deprecated module `std::u32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\spatial_tree.rs:15:16
+   |
+15 | use std::{ops, u32};
+   |                ^^^
+
+warning: use of deprecated constant `std::u32::MAX`: replaced by the `MAX` associated constant on this type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\spatial_tree.rs:66:65
+   |
+66 |     pub const INVALID: SpatialNodeIndex = SpatialNodeIndex(u32::MAX);
+   |                                                                 ^^^
+
+warning: use of deprecated constant `std::u32::MAX`: replaced by the `MAX` associated constant on this type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\spatial_tree.rs:73:65
+   |
+73 |     pub const UNKNOWN: SpatialNodeIndex = SpatialNodeIndex(u32::MAX - 1);
+   |                                                                 ^^^
+
+warning: use of deprecated constant `std::u32::MAX`: replaced by the `MAX` associated constant on this type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\spatial_tree.rs:98:43
+   |
+98 |         debug_assert!(index < ::std::u32::MAX as usize);
+   |                                           ^^^
+
+warning: use of deprecated module `std::u64`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\composite.rs:24:16
+   |
+24 | use std::{ops, u64, os::raw::c_void, hash};
+   |                ^^^
+
+warning: use of deprecated constant `std::u64::MAX`: replaced by the `MAX` associated constant on this type
+    --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\composite.rs:1344:69
+     |
+1344 |     pub const DEBUG_OVERLAY: NativeSurfaceId = NativeSurfaceId(u64::MAX);
+     |                                                                     ^^^
+
+warning: use of deprecated module `std::u32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\freelist.rs:23:16
+   |
+23 | use std::{fmt, u32};
+   |                ^^^
+
+warning: use of deprecated module `std::i32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\gpu_types.rs:18:10
+   |
+18 | use std::i32;
+   |          ^^^
+
+warning: use of deprecated constant `std::i32::MAX`: replaced by the `MAX` associated constant on this type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\gpu_types.rs:37:24
+   |
+37 |         ZBufferId(i32::MAX)
+   |                        ^^^
+
+warning: use of deprecated module `std::usize`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\internal_types.rs:23:11
+   |
+23 | use std::{usize, i32};
+   |           ^^^^^
+
+warning: use of deprecated module `std::i32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\internal_types.rs:23:18
+   |
+23 | use std::{usize, i32};
+   |                  ^^^
+
+warning: use of deprecated module `std::u8`: all constants in this module replaced by associated constants on the type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\picture.rs:130:16
+    |
+130 | use std::{mem, u8, u32};
+    |                ^^
+
+warning: use of deprecated module `std::u32`: all constants in this module replaced by associated constants on the type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\picture.rs:130:20
+    |
+130 | use std::{mem, u8, u32};
+    |                    ^^^
+
+warning: use of deprecated module `std::u32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\prim_store\mod.rs:24:17
+   |
+24 | use std::{hash, u32, usize};
+   |                 ^^^
+
+warning: use of deprecated module `std::usize`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\prim_store\mod.rs:24:22
+   |
+24 | use std::{hash, u32, usize};
+   |                      ^^^^^
+
+warning: use of deprecated module `std::u32`: all constants in this module replaced by associated constants on the type
+ --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\prim_store\storage.rs:5:37
+  |
+5 | use std::{ops, marker::PhantomData, u32};
+  |                                     ^^^
+
+warning: use of deprecated constant `std::u32::MAX`: replaced by the `MAX` associated constant on this type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\prim_store\storage.rs:41:46
+   |
+41 |     pub const INVALID: Index<T> = Index(u32::MAX, PhantomData);
+   |                                              ^^^
+
+warning: use of deprecated constant `std::u32::MAX`: replaced by the `MAX` associated constant on this type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\prim_store\storage.rs:42:45
+   |
+42 |     pub const UNUSED: Index<T> = Index(u32::MAX-1, PhantomData);
+   |                                             ^^^
+
+warning: use of deprecated module `std::u32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_backend.rs:70:16
+   |
+70 | use std::{mem, u32};
+   |                ^^^
+
+warning: use of deprecated module `std::usize`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task_graph.rs:29:11
+   |
+29 | use std::{usize, f32};
+   |           ^^^^^
+
+warning: use of deprecated module `std::usize`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task_cache.rs:17:16
+   |
+17 | use std::{mem, usize, f32, i32};
+   |                ^^^^^
+
+warning: use of deprecated module `std::i32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task_cache.rs:17:28
+   |
+17 | use std::{mem, usize, f32, i32};
+   |                            ^^^
+
+warning: use of deprecated module `std::usize`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task.rs:25:11
+   |
+25 | use std::{usize, f32, i32, u32};
+   |           ^^^^^
+
+warning: use of deprecated module `std::i32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task.rs:25:23
+   |
+25 | use std::{usize, f32, i32, u32};
+   |                       ^^^
+
+warning: use of deprecated module `std::u32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task.rs:25:28
+   |
+25 | use std::{usize, f32, i32, u32};
+   |                            ^^^
+
+warning: use of deprecated constant `std::i32::MAX`: replaced by the `MAX` associated constant on this type
+    --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task.rs:1787:58
+     |
+1787 |                         std_deviation_x.clamp(0.0, (i32::MAX / 2) as f32) * device_to_render_scale,
+     |                                                          ^^^
+
+warning: use of deprecated constant `std::i32::MAX`: replaced by the `MAX` associated constant on this type
+    --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task.rs:1788:58
+     |
+1788 |                         std_deviation_y.clamp(0.0, (i32::MAX / 2) as f32) * device_to_render_scale,
+     |                                                          ^^^
+
+warning: use of deprecated constant `std::i32::MAX`: replaced by the `MAX` associated constant on this type
+    --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task.rs:1909:58
+     |
+1909 |                         std_deviation_x.clamp(0.0, (i32::MAX / 2) as f32) * device_to_render_scale,
+     |                                                          ^^^
+
+warning: use of deprecated constant `std::i32::MAX`: replaced by the `MAX` associated constant on this type
+    --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task.rs:1910:58
+     |
+1910 |                         std_deviation_y.clamp(0.0, (i32::MAX / 2) as f32) * device_to_render_scale,
+     |                                                          ^^^
+
+warning: use of deprecated constant `std::f32::MAX`: replaced by the `MAX` associated constant on `f32`
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\renderer\debug.rs:186:30
+    |
+186 |         let mut min_x = f32::MAX;
+    |                              ^^^
+
+warning: use of deprecated constant `std::f32::MAX`: replaced by the `MAX` associated constant on `f32`
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\renderer\debug.rs:187:31
+    |
+187 |         let mut max_x = -f32::MAX;
+    |                               ^^^
+
+warning: use of deprecated constant `std::f32::MAX`: replaced by the `MAX` associated constant on `f32`
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\renderer\debug.rs:188:30
+    |
+188 |         let mut min_y = f32::MAX;
+    |                              ^^^
+
+warning: use of deprecated constant `std::f32::MAX`: replaced by the `MAX` associated constant on `f32`
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\renderer\debug.rs:189:31
+    |
+189 |         let mut max_y = -f32::MAX;
+    |                               ^^^
+
+warning: use of deprecated module `std::i32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\renderer\gpu_buffer.rs:10:10
+   |
+10 | use std::i32;
+   |          ^^^
+
+warning: use of deprecated module `std::u32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\resource_cache.rs:54:10
+   |
+54 | use std::u32;
+   |          ^^^
+
+warning: use of deprecated constant `std::u32::MAX`: replaced by the `MAX` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\resource_cache.rs:203:63
+    |
+203 |     pub const INVALID: ImageGeneration = ImageGeneration(u32::MAX);
+    |                                                               ^^^
+
+warning: use of deprecated module `std::usize`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\scene_building.rs:95:21
+   |
+95 | use std::{f32, mem, usize};
+   |                     ^^^^^
+
+warning: use of deprecated module `std::usize`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\segment.rs:54:16
+   |
+54 | use std::{cmp, usize};
+   |                ^^^^^
+
+warning: use of deprecated constant `std::usize::MAX`: replaced by the `MAX` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\segment.rs:227:42
+    |
+227 |             item_index: ItemIndex(usize::MAX),
+    |                                          ^^^
+
+warning: use of deprecated module `std::i32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\util.rs:10:11
+   |
+10 | use std::{i32, f32, fmt, ptr};
+   |           ^^^
+
+warning: use of deprecated constant `std::i32::MIN`: replaced by the `MIN` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\util.rs:997:38
+    |
+997 |             DeviceIntPoint::new(i32::MIN / 2, i32::MIN / 2),
+    |                                      ^^^
+
+warning: use of deprecated constant `std::i32::MIN`: replaced by the `MIN` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\util.rs:997:52
+    |
+997 |             DeviceIntPoint::new(i32::MIN / 2, i32::MIN / 2),
+    |                                                    ^^^
+
+warning: use of deprecated constant `std::i32::MAX`: replaced by the `MAX` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\util.rs:998:37
+    |
+998 |             DeviceIntSize::new(i32::MAX, i32::MAX),
+    |                                     ^^^
+
+warning: use of deprecated constant `std::i32::MAX`: replaced by the `MAX` associated constant on this type
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\util.rs:998:47
+    |
+998 |             DeviceIntSize::new(i32::MAX, i32::MAX),
+    |                                               ^^^
+
+warning: use of deprecated module `std::usize`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\visibility.rs:12:10
+   |
+12 | use std::usize;
+   |          ^^^^^
+
+warning: use of deprecated module `std::i32`: all constants in this module replaced by associated constants on the type
+ --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\image_tiling.rs:9:10
+  |
+9 | use std::i32;
+  |          ^^^
+
+warning: use of deprecated module `std::u64`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\intern.rs:41:16
+   |
+41 | use std::{ops, u64};
+   |                ^^^
+
+warning: use of deprecated module `std::u32`: all constants in this module replaced by associated constants on the type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_api.rs:12:10
+   |
+12 | use std::u32;
+   |          ^^^
+
+warning: use of deprecated associated function `core::num::<impl u32>::max_value`: replaced by the `MAX` associated constant on this type
+  --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\prim_store\storage.rs:37:34
+   |
+37 |         debug_assert!(idx < u32::max_value() as usize);
+   |                                  ^^^^^^^^^
+
+   Compiling rustls-webpki v0.103.16
+warning: field `frame_id` is never read
+   --> C:\Users\Ant\AppData\Local\Temp\opencode\webrender-vk\webrender\src\render_task_graph.rs:259:5
+    |
+246 | pub struct RenderTaskGraph {
+    |            --------------- field in this struct
+...
+259 |     frame_id: FrameId,
+    |     ^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling servo-malloc-size-of v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\malloc_size_of)
+   Compiling servo-base v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\base)
+   Compiling servo-url v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\url)
+   Compiling servo-geometry v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\geometry)
+   Compiling servo-media-streams v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\streams)
+   Compiling servo-media-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\traits)
+   Compiling servo-timers v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\timers)
+   Compiling servo-xpath v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\xpath)
+   Compiling servo-media-webrtc v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\webrtc)
+   Compiling servo-pixels v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\pixels)
+   Compiling servo-profile-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\profile)
+   Compiling servo-media-player v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\player)
+   Compiling servo-background-hang-monitor-api v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\background_hang_monitor)
+   Compiling servo-fonts-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\fonts)
+   Compiling servo-webgpu-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\webgpu)
+   Compiling servo-storage-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\storage)
+   Compiling servo-media-audio v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\audio)
+   Compiling tokio-rustls v0.26.6
+   Compiling tungstenite v0.30.0
+   Compiling hyper-rustls v0.27.10
+   Compiling rustls-platform-verifier v0.7.1
+   Compiling async-tungstenite v0.35.0
+   Compiling servo-background-hang-monitor v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\background_hang_monitor)
+   Compiling servo-media-gstreamer-render v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\backends\gstreamer\render)
+   Compiling servo-profile v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\profile)
+   Compiling servo-media v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\servo-media)
+   Compiling servo-paint-api v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\paint)
+   Compiling servo-webxr-api v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\webxr)
+   Compiling servo-net-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\net)
+   Compiling servo-media-thread v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\media-thread)
+   Compiling servo-bluetooth-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\bluetooth)
+   Compiling servo-webgpu v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\webgpu)
+   Compiling servo-canvas-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\canvas)
+   Compiling servo-webxr v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\webxr)
+   Compiling servo-bluetooth v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\bluetooth)
+   Compiling servo-default-resources v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\default-resources)
+   Compiling servo-wakelock v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\wakelock)
+   Compiling servo-devtools-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\devtools)
+   Compiling servo-fonts v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\fonts)
+   Compiling servo-storage v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\storage)
+   Compiling servo-media-gstreamer v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\backends\gstreamer)
+   Compiling servo-net v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\net)
+   Compiling servo-constellation-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\constellation)
+   Compiling servo-webgl v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\webgl)
+   Compiling servo-canvas v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\canvas)
+warning: `webrender` (lib) generated 62 warnings
+   Compiling servo-media-dummy v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\media\backends\dummy)
+   Compiling servo-script-traits v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\script)
+   Compiling servo-layout-api v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\shared\layout)
+   Compiling servo-metrics v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\metrics)
+   Compiling servo-paint v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\paint)
+   Compiling servo-constellation v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\constellation)
+   Compiling servo-webdriver-server v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\webdriver_server)
+   Compiling servo-layout v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\layout)
+   Compiling servo v0.8.0 (C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\components\servo)
+      Timing report saved to C:\Users\Ant\AppData\Local\Temp\opencode\servo-vk\target\cargo-timings\cargo-timing-20261119T083402866Z-074f00052dcf6a55.html
+    Finished `release` profile [optimized] target(s) in 9m 13s
+Building `release` build with crown disabled (no JS garbage collection linting).
+ • Copying ANGLE DLLs to binary directory...
+ • Copying GStreamer DLLs to binary directory...
+ • Copying MSVC DLLs to binary directory...
+    • Copying C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Redist\MSVC\14.50.35710\x64\Microsoft.VC145.CRT\msvcp140.dll
+    • Copying C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Redist\MSVC\14.50.35710\x64\Microsoft.VC145.CRT\vcruntime140.dll
+    • Copying C:\Program Files (x86)\Windows Kits\10\Redist\10.0.26100.0\ucrt\DLLs\x64\api-ms-win-crt-runtime-l1-1-0.dll
+Succeeded in 0:09:16

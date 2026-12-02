@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>gradients</title>
+<style>
+  html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #000000; }
+  #linear {
+    position: absolute; left: 0; top: 0; width: 100%; height: 200px;
+    background: linear-gradient(to right, #000000, #ffffff);
+  }
+  #diagonal {
+    position: absolute; left: 0; top: 200px; width: 50%; height: 200px;
+    background: linear-gradient(45deg, #ff0000, #00ff00, #0000ff);
+  }
+  #radial {
+    position: absolute; left: 400px; top: 200px; width: 400px; height: 200px;
+    background: radial-gradient(circle at 50% 50%, #ffffff, #000000);
+  }
+  #repeating {
+    position: absolute; left: 0; top: 400px; width: 100%; height: 200px;
+    background: repeating-linear-gradient(to right, #000000 0px, #000000 40px, #ff0000 40px, #ff0000 80px);
+  }
+</style>
+</head>
+<body>
+<div id="linear"></div><div id="diagonal"></div><div id="radial"></div><div id="repeating"></div>
+</body>
+</html>

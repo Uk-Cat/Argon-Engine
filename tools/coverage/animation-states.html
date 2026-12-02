@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>animation states</title>
+<!--
+  The page of tools/animation_session.py.
+
+  Six elements sit at deterministic animation states: three animate a painted
+  property (background-colour, which forces a repaint) and three animate the
+  position of the element (left, which changes layout), each paused at 25%, 50%
+  and 75% of a four second animation. A paused animation is a fixed state, so
+  the frame does not depend on the wall-clock frame cadence and the capture is
+  reproducible; a running animation cannot be captured deterministically by the
+  command line, which only saves the stable image.
+-->
+<style>
+  html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #101010; }
+  @keyframes sweep { from { background-color: #000000; } to { background-color: #ffffff; } }
+  @keyframes slide { from { left: 40px; } to { left: 340px; } }
+  .paint {
+    position: absolute; top: 60px; width: 120px; height: 120px;
+    background-color: #000000;
+    animation: sweep 4s linear both paused;
+  }
+  .move {
+    position: absolute; top: 300px; width: 100px; height: 100px;
+    background-color: #ff0000;
+    animation: slide 4s linear both paused;
+  }
+  /* 25%: a quarter of the way from black to white, and 115px. */
+  #p25 { left: 40px; animation-delay: -1s; }
+  #m25 { left: 40px; animation-delay: -1s; }
+  /* 50%: half way, and 190px. */
+  #p50 { left: 240px; animation-delay: -2s; }
+  #m50 { left: 40px; animation-delay: -2s; }
+  /* 75%: three quarters, and 265px. */
+  #p75 { left: 440px; animation-delay: -3s; }
+  #m75 { left: 40px; animation-delay: -3s; }
+</style>
+</head>
+<body>
+<div id="p25" class="paint"></div>
+<div id="p50" class="paint"></div>
+<div id="p75" class="paint"></div>
+<div id="m25" class="move"></div>
+<div id="m50" class="move"></div>
+<div id="m75" class="move"></div>
+</body>
+</html>

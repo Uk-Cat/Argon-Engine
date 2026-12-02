@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>resize event</title>
+<!--
+  A page that repaints when the window is resized: the fill is red until a
+  resize event is handled, and green afterwards. A screenshot taken after a
+  resize therefore proves that the update was delivered and painted while the
+  window changed, not only that the window changed size.
+-->
+<style>
+  html, body { margin: 0; padding: 0; width: 100%; height: 100%; }
+  #fill { position: absolute; left: 0; top: 0; right: 0; bottom: 0; background: #ff0000; }
+</style>
+</head>
+<body>
+<div id="fill"></div>
+<script>
+  window.addEventListener('resize', function () {
+    document.getElementById('fill').style.background = '#00ff00';
+  });
+</script>
+</body>
+</html>

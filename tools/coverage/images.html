@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>images</title>
+<style>
+  html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #101010; }
+  .photo { position: absolute; image-rendering: auto; }
+  #big { left: 20px; top: 20px; width: 256px; height: 256px; }
+  #pixelated { left: 300px; top: 20px; width: 192px; height: 192px; image-rendering: pixelated; }
+  #small { left: 520px; top: 20px; width: 32px; height: 32px; }
+  #faded { left: 20px; top: 300px; width: 200px; height: 200px; opacity: 0.5; }
+  #tiled {
+    position: absolute; left: 300px; top: 300px; width: 400px; height: 200px;
+    background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAoklEQVR4nOWWwQ7DMAhDbav//8vetTm0SyA06eZzwE8GodCAkRBT1YCwWPp7gCOUwGnu5xVgKYDHnnDqDrizW6BEFeYjpaoy722hSvOeVqo2/9ZSWCztB+A6M78jgYdFwE0yduSixwchLJa2A2D2j3UrvyCBLQBYMgaPJcCpEI6NgFMgnNsBpiA8ZwkZgnDsFPfo+lyPgzIC0ML84h14UssBPoOuLSWlm2ppAAAAAElFTkSuQmCC");
+    background-repeat: repeat;
+  }
+</style>
+</head>
+<body>
+<img id="big" class="photo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAoklEQVR4nOWWwQ7DMAhDbav//8vetTm0SyA06eZzwE8GodCAkRBT1YCwWPp7gCOUwGnu5xVgKYDHnnDqDrizW6BEFeYjpaoy722hSvOeVqo2/9ZSWCztB+A6M78jgYdFwE0yduSixwchLJa2A2D2j3UrvyCBLQBYMgaPJcCpEI6NgFMgnNsBpiA8ZwkZgnDsFPfo+lyPgzIC0ML84h14UssBPoOuLSWlm2ppAAAAAElFTkSuQmCC">
+<img id="pixelated" class="photo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAoklEQVR4nOWWwQ7DMAhDbav//8vetTm0SyA06eZzwE8GodCAkRBT1YCwWPp7gCOUwGnu5xVgKYDHnnDqDrizW6BEFeYjpaoy722hSvOeVqo2/9ZSWCztB+A6M78jgYdFwE0yduSixwchLJa2A2D2j3UrvyCBLQBYMgaPJcCpEI6NgFMgnNsBpiA8ZwkZgnDsFPfo+lyPgzIC0ML84h14UssBPoOuLSWlm2ppAAAAAElFTkSuQmCC">
+<img id="small" class="photo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAoklEQVR4nOWWwQ7DMAhDbav//8vetTm0SyA06eZzwE8GodCAkRBT1YCwWPp7gCOUwGnu5xVgKYDHnnDqDrizW6BEFeYjpaoy722hSvOeVqo2/9ZSWCztB+A6M78jgYdFwE0yduSixwchLJa2A2D2j3UrvyCBLQBYMgaPJcCpEI6NgFMgnNsBpiA8ZwkZgnDsFPfo+lyPgzIC0ML84h14UssBPoOuLSWlm2ppAAAAAElFTkSuQmCC">
+<img id="faded" class="photo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAoklEQVR4nOWWwQ7DMAhDbav//8vetTm0SyA06eZzwE8GodCAkRBT1YCwWPp7gCOUwGnu5xVgKYDHnnDqDrizW6BEFeYjpaoy722hSvOeVqo2/9ZSWCztB+A6M78jgYdFwE0yduSixwchLJa2A2D2j3UrvyCBLQBYMgaPJcCpEI6NgFMgnNsBpiA8ZwkZgnDsFPfo+lyPgzIC0ML84h14UssBPoOuLSWlm2ppAAAAAElFTkSuQmCC">
+<div id="tiled"></div>
+</body>
+</html>

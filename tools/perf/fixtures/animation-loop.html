@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>animation loop</title>
+<!--
+  A continuously animating page for steady-state measurement. It changes both a
+  composited property (transform) and a painted property (background-color) on
+  every animation frame, so the renderer keeps producing frames for as long as
+  the page is open. Unlike animation-states.html this page is deliberately not
+  deterministic; it is not for pixel capture, only for throughput and CPU cost.
+-->
+<style>
+  html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #101010; overflow: hidden; }
+  #box { position: absolute; left: 0; top: 0; width: 200px; height: 200px; background: #ff0000; }
+</style>
+</head>
+<body>
+<div id="box"></div>
+<script>
+  const box = document.getElementById('box');
+  function frame(now) {
+    const t = now / 1000;
+    box.style.transform =
+      'translate(' + (200 + 150 * Math.sin(t)) + 'px,' +
+      (150 + 100 * Math.cos(t * 1.3)) + 'px) rotate(' + (t * 40) + 'deg)';
+    box.style.backgroundColor = 'hsl(' + ((t * 60) % 360) + ',80%,50%)';
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+</script>
+</body>
+</html>

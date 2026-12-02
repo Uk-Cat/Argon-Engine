@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>webgl</title>
+<!--
+  A page whose content is a WebGL canvas. Servo draws WebGL through OpenGL
+  textures, which the Vulkan compositor cannot sample; the page is used to show
+  which compositor draws a page that needs a GL resource, rather than letting a
+  successful capture hide a fallback.
+-->
+<style>
+  html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #ffffff; }
+</style>
+</head>
+<body>
+<canvas id="canvas" width="300" height="300"></canvas>
+<script>
+  const canvas = document.getElementById('canvas');
+  const gl = canvas.getContext('webgl');
+  if (gl) {
+    gl.clearColor(1.0, 0.0, 1.0, 1.0);
+    gl.clear(gl.COLOR_BUFFER_BIT);
+  } else {
+    document.title = 'no webgl';
+  }
+</script>
+</body>
+</html>
